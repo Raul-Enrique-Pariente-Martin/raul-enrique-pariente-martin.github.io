@@ -260,17 +260,17 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     .byline, .venue { color: var(--muted); font-size: .89rem; }
     .summary { max-width: 75ch; margin-top: 1rem; }
     .links { margin-top: .5rem; }
+    #research { padding-bottom: clamp(2.3rem, 4.5vw, 3.7rem); }
     .other-writing {
-      display: grid;
-      grid-template-columns: minmax(7.5rem, .31fr) minmax(0, 1fr);
-      gap: .45rem clamp(1rem, 3vw, 2.5rem);
       margin-top: clamp(1.65rem, 4vw, 3rem);
-      padding-top: 1.15rem;
+      padding-top: 1.35rem;
       border-top: 1px solid var(--line);
     }
-    .other-writing h3 { font: 650 .83rem/1.6 var(--body); color: var(--green); }
-    .other-writing h4 { margin: 0 0 .24rem; font: 400 clamp(1.18rem, 2vw, 1.45rem)/1.27 var(--display); }
-    .other-writing h4 a { color: var(--ink); }
+    .other-writing h3 { margin: 0 0 .85rem; font: 400 clamp(1.65rem, 2.55vw, 2.15rem)/1.2 var(--display); color: var(--ink); }
+    .other-writing h4 { margin: 0 0 .35rem; font: 400 clamp(1.24rem, 2.1vw, 1.65rem)/1.28 var(--display); }
+    .other-writing h4 a { color: var(--ink); text-decoration: none; }
+    .other-writing h4 a:hover { text-decoration: underline; }
+    .other-writing .byline { max-width: 78ch; }
 
     .talk-carousel {
       display: grid;
@@ -355,7 +355,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       .contact { padding-block: .65rem; }
     }
     @media (max-width: 410px) {
-      .other-writing, .education li { grid-template-columns: minmax(0, 1fr); }
+      .education li { grid-template-columns: minmax(0, 1fr); }
       .nav { column-gap: .95rem; }
       .actions, .links { column-gap: 1rem; }
     }
